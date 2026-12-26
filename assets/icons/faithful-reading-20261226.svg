@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Faithful Reading">
+<title>Faithful Reading</title>
+<rect width="64" height="64" rx="11" fill="#191F28"/>
+<path fill="#fff" d="M8 12H29V20H16V28H27V36H16V52H8Z"/>
+<path fill="#fff" fill-rule="evenodd" d="M33 12H44C53 12 57 17 57 25C57 31 54 35 50 37L59 52H49L41 38V52H33ZM41 20V30H44C48 30 49 28 49 25S48 20 44 20Z"/>
+</svg>
